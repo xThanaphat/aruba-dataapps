@@ -1,7 +1,7 @@
 
-# Aruba Data Application Engineer — Hands-on Playbook (Portfolio-Ready)
+# Aruba Data Application— Hands-on Playbook
 
-**Purpose:** A compact, production-style project that demonstrates the core responsibilities of a **Data Application Engineer (KBank/KBTG Aruba)** —
+**Purpose:** A compact, production-style project that demonstrates the core responsibilities of a **Aruba** —
 data ingestion (batch & API), storage, transformation, serving data, observability, and CI — all runnable locally with Docker.
 
 ---
